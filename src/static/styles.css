@@ -672,3 +672,30 @@ footer {
   padding: 15px;
   font-weight: bold;
 }
+
+/* Announcements management modal items */
+.announcement-item {
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.announcement-msg {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.announcement-meta {
+  margin-top: 6px;
+}
+.cancel-btn {
+  background: var(--border);
+  color: var(--text-primary);
+  border-radius: 6px;
+  padding: 6px 10px;
+  border: none;
+}
+.confirm-btn {
+  background: var(--primary);
+  color: white;
+  border-radius: 6px;
+  padding: 6px 10px;
+  border: none;
+}
